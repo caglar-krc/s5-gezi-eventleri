@@ -1,3 +1,8 @@
+# PROJE HAKKINDA
+
+JavaScript ile kullanıcı etkileşimlerine dayalı bir web sayfası geliştirdim. Görseller üzerine gelindiğinde efekt uygulanması, klavye tuşlarıyla tema değiştirilmesi ve form alanındaki girişe göre butonun etkinleştirilmesi gibi özellikler ekledim.
+
+
 # Gezi Eventleri – DOM Etkileşimleri
 
 Doğa turizmi ve kamp organizasyonları düzenleyen bir firma, statik web sayfalarının yetersiz kaldığını fark etmiş ve kullanıcı etkileşimlerini artırmak istiyor.
